@@ -12,3 +12,5 @@ pss : <b>1234, 1111, 2222, 3333</b>
   loading="lazy" 
   decoding="async"
 />
+</br>
+https://smartmultitechsolution.github.io/pos-siang-malam/
